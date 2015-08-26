@@ -8,4 +8,6 @@
 8) We now need to import the subprojects, core, site, and admin. We do this by going to File --> Import, and picking Existing Maven Projects. Make sure you check the Add project(s) to working set box and pick the My Broadleaf Site working set. Also, make sure that all four project boxes are checked.
 9) Once the import is complete, you'll have to add two buildfiles, one for site and one for admin. Click on the Add Buildfiles button on the Ant pane in Eclipse.
 10) Update maven.home in Demosite/build.properties
+11) Configure project name (com.ecomm) by clicking change-identifier in Broadleaf Demo Tools in Ant panel
+12) Set up JAVA_HOME, MAVEN_HOME and add MAVEN_HOME/bin;JAVA_HOME/bin to Path in Env variables
 
